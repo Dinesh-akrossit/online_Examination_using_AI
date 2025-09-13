@@ -1,0 +1,58 @@
+cookie:
+  expiry_days: 30
+  key: some_signature_key
+  name: some_cookie_name
+credentials:
+  usernames:
+    admin:
+      email: admin@gmail.com
+      failed_login_attempts: 0
+      first_name: admin
+      last_name: Dinesh
+      logged_in: true
+      password: $2b$12$pOXJra5SPJ01tfo2tt/TLu0Mp.ubeHgreGp7spVbWgxBB2Tdp.fsa
+      password_hint: admin
+      roles:
+      - admin
+    basha:
+      email: 1@gmail.com
+      failed_login_attempts: 0
+      first_name: basha
+      last_name: basha
+      logged_in: false
+      password: $2b$12$OYGUbpiMwYYy62tcF1wOt.vzlu7BxhJHQZ5Ar.V97BdJhPfMUECm6
+      password_hint: name
+      roles:
+      - student
+    bashastudent:
+      email: basha@gmail.com
+      first_name: basha
+      last_name: bhai
+      logged_in: false
+      password: $2b$12$Uhx9Dv7mSmsc85shlK0C7Ol9o.gNfUUkB25hCdqAMogwoDhNEujmm
+      password_hint: name
+      roles:
+      - student
+    dinesh12:
+      email: 12@gmail.com
+      failed_login_attempts: 0
+      first_name: Dinesh Kumar
+      last_name: Banavath
+      logged_in: false
+      password: $2b$12$ZwsVRNF9T8kmnaR9yon5O.pWoQ.8ZdY4P2VLuhalSPpyb3pjLO4OG
+      password_hint: name and roll number
+      roles:
+      - teacher
+    dineshteacher:
+      email: banavathdinesh2@gmail.com
+      failed_login_attempts: 0
+      first_name: Dinesh
+      last_name: kumar
+      logged_in: false
+      password: $2b$12$nUAklHM.XuZAbXLp7x0KVeD5jZunxdjdknOj6rlKg6TXLLcNQ5FDq
+      password_hint: name
+      roles:
+      - teacher
+pre-authorized:
+  emails:
+  - melsby@gmail.com
